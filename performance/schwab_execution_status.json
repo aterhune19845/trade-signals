@@ -1,0 +1,15 @@
+{
+  "actual_fills": 20,
+  "api_reconciliation": {
+    "missing_fees": 0,
+    "observed_utc": "2026-12-01T21:21:27.998029+00:00",
+    "passed": true,
+    "reason": null,
+    "scope": "API orders, transactions, fees, cash and holdings; not independent statement certification"
+  },
+  "checked_utc": "2026-12-01T22:02:33.696790+00:00",
+  "evidence_head_sha256": "f82c17d86d9682480ba8606ac91499eb1cf655f10634a487d93e71903166edad",
+  "notes": "No production cycle is not intentional holding. Later status/fee versions append; earlier evidence remains.",
+  "production_cycles": 0,
+  "schema": "schwab-execution-status/v1"
+}

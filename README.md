@@ -131,4 +131,9 @@ hypothetical and separate. Operational test gains, losses and fees remain in
 actual account NAV, not reclassified as strategy trades. Collection status
 discloses whether production execution is enabled; observation alone does not
 prove an order was filled.
+
+[Schwab execution evidence](performance/schwab_execution.jsonl) records actual
+fills (including separately labeled operational tests), production target plans,
+and completed/blocked outcomes. Later fill/fee versions append without replacing
+older evidence. [Execution collection status](performance/schwab_execution_status.json).
 <!-- BROKER_MIGRATION_ACTUAL_END -->
