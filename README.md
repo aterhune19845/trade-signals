@@ -11,7 +11,7 @@ returns have not been relabeled as hypothetical fills or overwritten by shadow r
 
 ### Hypothetical canonical-strategy shadow — not live trading
 
-**Strategy evidence unavailable/stale: publication failed validation. No flat or invented return was substituted.**
+Original v1 segment is **paused** at its last published row; November 27 has no valid saved signal. No return bridges that gap. A **separate hypothetical segment** starts at 100 on November 30, with index **99.455553** through 2026-12-01. It starts in the anchor day's canonical target fractions, assumes no anchor entry cost, and is not a continuous return from the original segment or actual account. [New segment disclosures](performance/strategy_shadow_segments/2026-11-30/segment.json) · [New segment returns](performance/strategy_shadow_segments/2026-11-30/strategy_shadow.csv)
 
 This separate index is anchored at 100 on November 18, 2026 using the pre-block portfolio
 fractions. It follows the **first saved scheduled decision** each session, not later retry

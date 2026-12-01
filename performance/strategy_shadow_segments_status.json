@@ -1,0 +1,26 @@
+{
+  "active_segment": {
+    "basis": "hypothetical-strategy-shadow-not-realized-account-return",
+    "drawdown_pct": -0.5444466073939114,
+    "head_sha256": "b73ba1fa8aca581bb80e8d8945fbca72356ec59f8377fdc2b1f416212ed8c21c",
+    "index": 99.45555339260609,
+    "last_date": "2026-12-01",
+    "limitations": [
+      "Hypothetical canonical-target book; not proof of broker acceptance, fills, or realized performance.",
+      "Assumes fractional execution; no broker minimums, fixed/regulatory fees, settlement, or market capacity.",
+      "Cash earns zero; ETF expenses/leverage financing are embedded in observed/proxy price returns.",
+      "Canonical model safety rules retained; customer-account catastrophe overrides are not applied.",
+      "Proxy returns and cross-vintage adjustment alignment are modeling assumptions, not actual ETF fills or broker cash dividends.",
+      "No strategy returns inferred for missing sessions; missing evidence is a hard failure.",
+      "Does not replace or splice into the real-account performance history."
+    ],
+    "policy_sha256": "e599b4efe379eb692d093b54264ab0bca196a5b9ecb1466a45301f947fff107f",
+    "return_pct": -0.5444466073939083,
+    "sessions": 2,
+    "start_date": "2026-11-30",
+    "status": "ok"
+  },
+  "checked_utc": "2026-12-01T22:01:49.275492+00:00",
+  "original_segment_status": "error",
+  "status": "ok"
+}

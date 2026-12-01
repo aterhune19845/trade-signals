@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-01T21:20:26.247843+00:00",
+  "checked_utc": "2026-12-01T22:01:49.275492+00:00",
   "error_type": "ValueError",
   "message": "Strategy shadow failed source, completeness, or immutable-history validation. No new shadow returns published.",
   "status": "error"
