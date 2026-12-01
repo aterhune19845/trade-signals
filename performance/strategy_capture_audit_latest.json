@@ -1,6 +1,6 @@
 {
   "scope": "archived engine replay, not live fills or settlement",
-  "session_date": "2026-11-30",
-  "source_event_sha256": "861845714bc1df468e68546b0395431c9ab141262914533e369d43532fe71aa2",
+  "session_date": "2026-12-01",
+  "source_event_sha256": "85dde6c84ba715740e3fbd2cb931cbab18792e993ffbf876c45753b866cd2336",
   "status": "passed"
 }
