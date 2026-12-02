@@ -1,3 +1,4 @@
 date,strategy_shadow_index,daily_return_pct,drawdown_pct,publication_basis
 2026-11-30,100.00000000,0.00000000,0.00000000,retrospective-from-contemporaneously-archived-inputs
 2026-12-01,99.45555339,-0.54444661,-0.54444661,retrospective-from-contemporaneously-archived-inputs
+2026-12-02,99.44499048,-0.01062073,-0.55500952,prospective
