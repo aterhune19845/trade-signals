@@ -1,26 +1,26 @@
 {
-  "published_utc": "2026-12-04T21:20:01Z",
+  "published_utc": "2026-12-07T21:20:56Z",
   "status": "ok",
-  "data_date": "2026-12-04",
+  "data_date": "2026-12-07",
   "weights": {
-    "BIL": 0.7585,
-    "TLT": 0.1076,
-    "TQQQ": 0.1339
+    "BIL": 0.7654,
+    "TLT": 0.0995,
+    "TQQQ": 0.1351
   },
   "cash": 0.0,
-  "eq_exposure": 0.402,
+  "eq_exposure": 0.4053,
   "gold_exposure": 0,
   "cat_halted": false,
   "engine": "validate_combined fortify=True cat_dd=-0.32 rebal_drift=0.05 pvol=0.19 risk_on_confirm=5 dip_confirm=9 halt_confirm=5 excess_mom_regime m3_intl_regime cash_tips_regime gold2x_available=False",
-  "decision_id": "3057bbfe7852bee3",
-  "execution_status": "not_executed_signal_only",
+  "decision_id": "e4094cd38330429f",
+  "execution_status": "rebalanced_with_deferrals",
   "canonical_strategy_weights": {
-    "BIL": 0.7585,
-    "TLT": 0.1076,
-    "TQQQ": 0.1339
+    "BIL": 0.7654,
+    "TLT": 0.0995,
+    "TQQQ": 0.1351
   },
   "performance_basis": "actual-account-performance-and-hypothetical-strategy-shadow-are-separate",
-  "source": "hash-verified strategy-only decision; no broker execution attempted",
-  "source_kind": "execution-independent-signal-capture",
+  "source": "hash-verified canonical decision + broker-resolved live target",
+  "source_kind": "schwab-production-decision",
   "disclaimer": "For informational and educational purposes only. NOT investment advice, not a solicitation, and not a recommendation to buy or sell any security. Past and simulated performance does not guarantee future results. The author is not a registered investment adviser."
 }
