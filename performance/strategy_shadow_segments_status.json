@@ -1,10 +1,10 @@
 {
   "active_segment": {
     "basis": "hypothetical-strategy-shadow-not-realized-account-return",
-    "drawdown_pct": -1.258994153618087,
-    "head_sha256": "89d2e61f967e68faa72bcddd9e8de5e16a759230b70c15bcd44003c6caad83d4",
-    "index": 98.74100584638191,
-    "last_date": "2026-12-09",
+    "drawdown_pct": -2.3129195768889277,
+    "head_sha256": "0bc555601200196b80c646455e83bfafeb4b09af84eb5395b7e5e32a246ac2d9",
+    "index": 97.68708042311107,
+    "last_date": "2026-12-10",
     "limitations": [
       "Hypothetical canonical-target book; not proof of broker acceptance, fills, or realized performance.",
       "Assumes fractional execution; no broker minimums, fixed/regulatory fees, settlement, or market capacity.",
@@ -15,12 +15,12 @@
       "Does not replace or splice into the real-account performance history."
     ],
     "policy_sha256": "e599b4efe379eb692d093b54264ab0bca196a5b9ecb1466a45301f947fff107f",
-    "return_pct": -1.2589941536180902,
-    "sessions": 8,
+    "return_pct": -2.3129195768889304,
+    "sessions": 9,
     "start_date": "2026-11-30",
     "status": "ok"
   },
-  "checked_utc": "2026-12-09T21:20:01.730738+00:00",
+  "checked_utc": "2026-12-10T21:20:56.167868+00:00",
   "original_segment_status": "error",
   "status": "ok"
 }
