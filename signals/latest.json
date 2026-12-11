@@ -1,23 +1,23 @@
 {
-  "published_utc": "2026-12-10T21:20:56Z",
+  "published_utc": "2026-12-11T21:20:56Z",
   "status": "ok",
-  "data_date": "2026-12-10",
+  "data_date": "2026-12-11",
   "weights": {
-    "BIL": 0.7861,
-    "TLT": 0.0751,
-    "TQQQ": 0.1387
+    "BIL": 0.7935,
+    "TLT": 0.0665,
+    "TQQQ": 0.14
   },
   "cash": 0.0,
-  "eq_exposure": 0.41609999999999997,
+  "eq_exposure": 0.42000000000000004,
   "gold_exposure": 0,
   "cat_halted": false,
   "engine": "validate_combined fortify=True cat_dd=-0.32 rebal_drift=0.05 pvol=0.19 risk_on_confirm=5 dip_confirm=9 halt_confirm=5 excess_mom_regime m3_intl_regime cash_tips_regime gold2x_available=False",
-  "decision_id": "0543eeef450286ae",
-  "execution_status": "rebalanced_with_deferrals",
+  "decision_id": "8f88ac6b176aa856",
+  "execution_status": "held",
   "canonical_strategy_weights": {
-    "BIL": 0.7861,
-    "TLT": 0.0751,
-    "TQQQ": 0.1387
+    "BIL": 0.7935,
+    "TLT": 0.0665,
+    "TQQQ": 0.14
   },
   "performance_basis": "actual-account-performance-and-hypothetical-strategy-shadow-are-separate",
   "source": "hash-verified canonical decision + broker-resolved live target",
