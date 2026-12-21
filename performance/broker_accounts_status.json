@@ -1,7 +1,7 @@
 {
   "basis": "actual-account-observations; not strategy-only returns",
-  "checked_utc": "2026-12-18T21:22:01.549227+00:00",
+  "checked_utc": "2026-12-21T21:22:01.851235+00:00",
   "production_enabled": true,
   "schema": "broker-accounts-publication/v1",
-  "status": "verified"
+  "status": "incomplete"
 }
