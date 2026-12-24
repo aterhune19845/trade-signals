@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-23T21:20:57.350979+00:00",
+  "checked_utc": "2026-12-24T21:20:02.078872+00:00",
   "error_type": "ValueError",
   "message": "New hypothetical segment failed validation; no returns invented.",
   "status": "error"
