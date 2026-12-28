@@ -8,8 +8,8 @@
     "scope": "API orders, transactions, fees, cash and holdings; not independent statement certification"
   },
   "blocked_attempts": 5,
-  "checked_utc": "2026-12-28T21:22:01.723936+00:00",
-  "evidence_head_sha256": "57235315305d25126bf8180c8850e109b6399e6ad928910b552ad2cfe108732c",
+  "checked_utc": "2026-12-28T21:33:28.404666+00:00",
+  "evidence_head_sha256": "d7369a6d9ae5d499812b5fb5abbdb45e8d72cd7222fd328364ef7f2c7a87838f",
   "notes": "No production cycle is not intentional holding. Later status/fee versions append; earlier evidence remains.",
   "production_cycles": 13,
   "schema": "schwab-execution-status/v1"

@@ -139,5 +139,7 @@ prove an order was filled.
 [Schwab execution evidence](performance/schwab_execution.jsonl) records actual
 fills (including separately labeled operational tests), production target plans,
 and completed/blocked outcomes. Later fill/fee versions append without replacing
-older evidence. [Execution collection status](performance/schwab_execution_status.json).
+older evidence. A separately labeled `hypothetical-sizing` review estimates
+what a blocked session might have done. It never counts as a trade or return.
+[Execution collection status](performance/schwab_execution_status.json).
 <!-- BROKER_MIGRATION_ACTUAL_END -->
