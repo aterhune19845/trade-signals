@@ -1,16 +1,16 @@
 {
-  "actual_fills": 35,
+  "actual_fills": 40,
   "api_reconciliation": {
     "missing_fees": 0,
-    "observed_utc": "2026-12-28T21:10:12.290043+00:00",
+    "observed_utc": "2026-12-29T21:11:05.870605+00:00",
     "passed": true,
     "reason": null,
     "scope": "API orders, transactions, fees, cash and holdings; not independent statement certification"
   },
   "blocked_attempts": 5,
-  "checked_utc": "2026-12-28T21:33:28.404666+00:00",
-  "evidence_head_sha256": "d7369a6d9ae5d499812b5fb5abbdb45e8d72cd7222fd328364ef7f2c7a87838f",
+  "checked_utc": "2026-12-29T21:22:01.796859+00:00",
+  "evidence_head_sha256": "e7b5cb217a633384ed5507fcaa5a5048ef8bab83517874175bd4f3c745403063",
   "notes": "No production cycle is not intentional holding. Later status/fee versions append; earlier evidence remains.",
-  "production_cycles": 13,
+  "production_cycles": 14,
   "schema": "schwab-execution-status/v1"
 }
