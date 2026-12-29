@@ -1,32 +1,32 @@
 {
-  "published_utc": "2026-12-28T21:20:56Z",
+  "published_utc": "2026-12-29T21:20:56Z",
   "status": "ok",
-  "data_date": "2026-12-28",
+  "data_date": "2026-12-29",
   "weights": {
-    "BIL": 0.784,
-    "GLDM": 0.0142,
-    "PDBC": 0.0119,
-    "QQQM": 0.1785,
-    "TIP": 0.0095,
-    "TQQQ": 0.0019
+    "BIL": 0.7155,
+    "GLDM": 0.0181,
+    "PDBC": 0.0151,
+    "QQQM": 0.2347,
+    "TIP": 0.0121,
+    "TQQQ": 0.0044
   },
   "cash": 0.0,
-  "eq_exposure": 0.184,
-  "gold_exposure": 0.014,
+  "eq_exposure": 0.24789999999999998,
+  "gold_exposure": 0.0181,
   "cat_halted": false,
   "engine": "validate_combined fortify=True cat_dd=-0.32 rebal_drift=0.05 pvol=0.19 risk_on_confirm=5 dip_confirm=9 halt_confirm=5 excess_mom_regime m3_intl_regime cash_tips_regime gold2x_available=False",
-  "decision_id": "dfae536c11cdf52a",
-  "execution_status": "not_executed_signal_only",
+  "decision_id": "29056a83463080aa",
+  "execution_status": "rebalanced_with_deferrals",
   "canonical_strategy_weights": {
-    "BIL": 0.784,
-    "GLDM": 0.0142,
-    "PDBC": 0.0119,
-    "QQQM": 0.1785,
-    "TIP": 0.0095,
-    "TQQQ": 0.0019
+    "BIL": 0.7155,
+    "GLDM": 0.0181,
+    "PDBC": 0.0151,
+    "QQQM": 0.2347,
+    "TIP": 0.0121,
+    "TQQQ": 0.0044
   },
   "performance_basis": "actual-account-performance-and-hypothetical-strategy-shadow-are-separate",
-  "source": "hash-verified strategy-only decision; no broker execution attempted",
-  "source_kind": "execution-independent-signal-capture",
+  "source": "hash-verified canonical decision + broker-resolved live target",
+  "source_kind": "schwab-production-decision",
   "disclaimer": "For informational and educational purposes only. NOT investment advice, not a solicitation, and not a recommendation to buy or sell any security. Past and simulated performance does not guarantee future results. The author is not a registered investment adviser."
 }
